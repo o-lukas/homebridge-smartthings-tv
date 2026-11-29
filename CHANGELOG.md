@@ -1,3 +1,13 @@
+# [4.0.0](https://github.com/o-lukas/homebridge-smartthings-tv/compare/v3.1.3...v4.0.0) (2026-11-29)
+
+### Build System
+
+* drop node 20 and add node 26 support ([d4886ea](https://github.com/o-lukas/homebridge-smartthings-tv/commit/d4886ea0cfca51492e58fdc11bcb417f7ee1058e))
+
+### BREAKING CHANGES
+
+* node 20 is no longer supported
+
 ## [3.1.3](https://github.com/o-lukas/homebridge-smartthings-tv/compare/v3.1.2...v3.1.3) (2026-11-29)
 
 
