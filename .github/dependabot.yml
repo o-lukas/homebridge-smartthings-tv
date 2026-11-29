@@ -12,6 +12,10 @@ updates:
     commit-message:
       prefix: "fix"
       prefix-development: "build"
+    ignore:
+      # typescript-eslint does not yet support typescript v7 (peer dependency)
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
     groups:
       development-dependencies:
         dependency-type: "development"
