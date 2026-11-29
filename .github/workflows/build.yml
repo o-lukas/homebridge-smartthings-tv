@@ -40,7 +40,7 @@ jobs:
           CI: true
 
       - name: Eventually create release
-        if: ${{ matrix.node-version == '24.x' }}
+        if: ${{ matrix.node-version == '26.x' }}
         run: npm run semantic-release
         env:
           CI: true
