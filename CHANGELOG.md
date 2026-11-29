@@ -1,3 +1,10 @@
+## [3.1.3](https://github.com/o-lukas/homebridge-smartthings-tv/compare/v3.1.2...v3.1.3) (2026-11-29)
+
+
+### Bug Fixes
+
+* bump @homebridge/plugin-ui-utils from 2.2.7 to 2.3.0 ([76710e5](https://github.com/o-lukas/homebridge-smartthings-tv/commit/76710e567af82f542b386ea3f752fa177c3914ac))
+
 ## [3.1.2](https://github.com/o-lukas/homebridge-smartthings-tv/compare/v3.1.1...v3.1.2) (2026-11-12)
 
 
