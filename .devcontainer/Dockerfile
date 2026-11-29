@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/javascript-node:24-trixie
+FROM mcr.microsoft.com/devcontainers/javascript-node:26-trixie
 
 # Install homebridge
 RUN curl -sSfL https://repo.homebridge.io/KEY.gpg | gpg --dearmor -o /usr/share/keyrings/homebridge.gpg \
