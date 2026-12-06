@@ -52,7 +52,7 @@
     "@types/ping": "^1.0.0",
     "@types/wol": "^1.0.4",
     "eslint": "^10.16.0",
-    "homebridge": "^2.5.0",
+    "homebridge": "^2.5.1",
     "nodemon": "^3.1.14",
     "rimraf": "^6.1.4",
     "semantic-release": "^26.0.1",
